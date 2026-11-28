@@ -1,0 +1,552 @@
+%CMF
+# %PSECTS Section
+# For each object file, details of its psects are enumerated here.
+# The begining of the section is indicated by %PSECTS.  The first
+# line indicates the name of the first object file, e.g.
+#    $foo.obj
+# Each line that follows describes a psect in that object file, until
+# the next object file.  The lines that describe a psect have the
+# format:
+#    <psect name> <class name> <space> <link address> <load addresses> <length> <delta> <reloc>
+# All addresses and the length are given in unqualified hexadecimal
+# in delta units.  Any other numeric values are decimal.
+%PSECTS
+$build/default/debug/Tulio.o
+resetVec CODE 0 7BC8 7BC8 4 1 2
+mainCode CODE 0 7BCC 7BCC 434 1 2
+udata_acs COMRAM 1 0 0 1A 1 1
+config CONFIG 4 300000 300000 E 1 1
+# %UNUSED Section
+# This section enumerates the unused ranges of each CLASS. Each entry
+# is described on a single line as follows:
+#    <class name> <range> <delta>
+# Addresses given in the range are in hexadecimal and units of delta.
+%UNUSED
+RAM 60-7FF 1
+SFR F60-FFF 1
+BANK0 60-FF 1
+BANK1 100-1FF 1
+BANK2 200-2FF 1
+BANK3 300-3FF 1
+BANK4 400-4FF 1
+BANK5 500-5FF 1
+BANK6 600-6FF 1
+BANK7 700-7FF 1
+CONST 0-7BC7 1
+IDLOC 200000-200007 1
+SMALLCONST 800-7BC7 1
+CODE 0-7BC7 1
+BIGRAM 0-7FF 1
+BIGSFR F60-FFF 1
+COMRAM 1A-5F 1
+EEDATA F00000-F000FF 1
+MEDIUMCONST 800-7BC7 1
+# %LINETAB Section
+# This section enumerates the file/line to address mappings.
+# The beginning of the section is indicated by %LINETAB.
+# The first line indicates the name of the first object file, e.g.
+#   $foo.obj
+# Each line that follows describes a single mapping until the next
+# object file.  Mappings have the following format:
+#    <address> <psect name> <class name> ><line number>:<file name>
+# The address is absolute and given given in unqualified hex 
+# in delta units of the psect. All mappings within an object file
+# are in ascending order of addresses.
+# All other numeric values are in decimal.
+%LINETAB
+$build/default/debug/Tulio.o
+7BCC mainCode CODE >88:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BD0 mainCode CODE >90:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BD4 mainCode CODE >91:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BD8 mainCode CODE >92:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BDC mainCode CODE >93:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BDE mainCode CODE >94:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BE0 mainCode CODE >95:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BE2 mainCode CODE >96:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BE4 mainCode CODE >97:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BE6 mainCode CODE >98:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BEA mainCode CODE >99:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BEC mainCode CODE >105:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BEE mainCode CODE >106:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BF0 mainCode CODE >107:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BF2 mainCode CODE >108:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BF4 mainCode CODE >109:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BF6 mainCode CODE >110:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BF8 mainCode CODE >112:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BFA mainCode CODE >113:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BFC mainCode CODE >114:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BFE mainCode CODE >115:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C00 mainCode CODE >116:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C02 mainCode CODE >118:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C04 mainCode CODE >119:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C06 mainCode CODE >120:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C08 mainCode CODE >121:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C0A mainCode CODE >122:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C0C mainCode CODE >123:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C0E mainCode CODE >124:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C10 mainCode CODE >125:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C12 mainCode CODE >126:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C14 mainCode CODE >127:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C16 mainCode CODE >128:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C18 mainCode CODE >129:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C1A mainCode CODE >130:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C1C mainCode CODE >131:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C1E mainCode CODE >132:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C20 mainCode CODE >133:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C22 mainCode CODE >134:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C24 mainCode CODE >135:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C26 mainCode CODE >137:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C2A mainCode CODE >138:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C2C mainCode CODE >139:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C30 mainCode CODE >140:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C34 mainCode CODE >141:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C38 mainCode CODE >142:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C3C mainCode CODE >143:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C40 mainCode CODE >144:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C44 mainCode CODE >145:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C46 mainCode CODE >151:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C48 mainCode CODE >152:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C4A mainCode CODE >153:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C4C mainCode CODE >154:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C4E mainCode CODE >155:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C50 mainCode CODE >156:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C52 mainCode CODE >157:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C54 mainCode CODE >158:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C58 mainCode CODE >159:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C5A mainCode CODE >162:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C5C mainCode CODE >163:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C5E mainCode CODE >164:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C60 mainCode CODE >165:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C62 mainCode CODE >166:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C64 mainCode CODE >167:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C66 mainCode CODE >168:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C68 mainCode CODE >169:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C6A mainCode CODE >170:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C6C mainCode CODE >171:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C6E mainCode CODE >173:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C70 mainCode CODE >176:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C74 mainCode CODE >177:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C78 mainCode CODE >178:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C7A mainCode CODE >180:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C7E mainCode CODE >181:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C82 mainCode CODE >183:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C86 mainCode CODE >184:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C88 mainCode CODE >187:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C8A mainCode CODE >188:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C8C mainCode CODE >189:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C8E mainCode CODE >190:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C92 mainCode CODE >191:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C94 mainCode CODE >194:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C96 mainCode CODE >195:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C9A mainCode CODE >196:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C9C mainCode CODE >200:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7C9E mainCode CODE >201:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CA0 mainCode CODE >202:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CA2 mainCode CODE >203:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CA4 mainCode CODE >204:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CA6 mainCode CODE >205:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CA8 mainCode CODE >206:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CAA mainCode CODE >210:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CAC mainCode CODE >211:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CAE mainCode CODE >212:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CB0 mainCode CODE >213:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CB2 mainCode CODE >219:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CB4 mainCode CODE >220:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CB6 mainCode CODE >222:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CB8 mainCode CODE >223:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CBA mainCode CODE >224:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CBC mainCode CODE >225:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CBE mainCode CODE >226:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CC2 mainCode CODE >227:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CC6 mainCode CODE >229:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CC8 mainCode CODE >230:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CCA mainCode CODE >231:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CCC mainCode CODE >232:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CCE mainCode CODE >233:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CD2 mainCode CODE >234:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CD6 mainCode CODE >236:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CD8 mainCode CODE >237:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CDA mainCode CODE >238:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CDC mainCode CODE >239:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CDE mainCode CODE >240:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CE2 mainCode CODE >241:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CE6 mainCode CODE >243:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CEA mainCode CODE >244:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CEC mainCode CODE >245:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CEE mainCode CODE >246:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CF0 mainCode CODE >247:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CF2 mainCode CODE >250:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CF4 mainCode CODE >251:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CF6 mainCode CODE >252:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CF8 mainCode CODE >253:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CFA mainCode CODE >254:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CFC mainCode CODE >255:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7CFE mainCode CODE >256:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D00 mainCode CODE >257:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D02 mainCode CODE >258:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D04 mainCode CODE >260:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D06 mainCode CODE >261:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D0A mainCode CODE >262:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D0C mainCode CODE >266:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D0E mainCode CODE >267:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D10 mainCode CODE >268:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D12 mainCode CODE >269:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D14 mainCode CODE >270:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D16 mainCode CODE >271:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D18 mainCode CODE >272:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D1A mainCode CODE >273:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D1C mainCode CODE >275:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D1E mainCode CODE >276:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D20 mainCode CODE >277:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D22 mainCode CODE >279:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D24 mainCode CODE >280:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D26 mainCode CODE >281:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D28 mainCode CODE >287:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D2A mainCode CODE >288:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D2C mainCode CODE >289:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D30 mainCode CODE >290:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D32 mainCode CODE >291:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D34 mainCode CODE >294:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D38 mainCode CODE >295:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D3A mainCode CODE >296:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D3E mainCode CODE >297:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D40 mainCode CODE >303:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D42 mainCode CODE >304:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D44 mainCode CODE >306:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D46 mainCode CODE >307:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D48 mainCode CODE >309:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D4A mainCode CODE >310:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D4C mainCode CODE >311:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D4E mainCode CODE >312:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D50 mainCode CODE >313:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D52 mainCode CODE >316:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D54 mainCode CODE >318:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D58 mainCode CODE >319:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D5A mainCode CODE >320:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D5C mainCode CODE >321:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D5E mainCode CODE >328:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D60 mainCode CODE >329:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D62 mainCode CODE >330:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D64 mainCode CODE >331:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D66 mainCode CODE >332:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D68 mainCode CODE >333:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D6A mainCode CODE >334:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D6C mainCode CODE >335:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D6E mainCode CODE >338:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D70 mainCode CODE >339:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D72 mainCode CODE >340:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D74 mainCode CODE >341:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D76 mainCode CODE >342:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D78 mainCode CODE >343:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D7A mainCode CODE >346:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D7E mainCode CODE >347:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D80 mainCode CODE >348:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D82 mainCode CODE >351:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D86 mainCode CODE >352:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D88 mainCode CODE >353:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D8A mainCode CODE >356:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D8C mainCode CODE >357:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D90 mainCode CODE >358:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D92 mainCode CODE >359:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D94 mainCode CODE >360:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D96 mainCode CODE >366:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D98 mainCode CODE >367:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D9C mainCode CODE >368:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7D9E mainCode CODE >369:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DA2 mainCode CODE >370:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DA4 mainCode CODE >371:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DA8 mainCode CODE >372:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DAA mainCode CODE >373:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DAE mainCode CODE >374:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DB0 mainCode CODE >377:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DB4 mainCode CODE >378:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DB6 mainCode CODE >379:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DBA mainCode CODE >380:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DBC mainCode CODE >381:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DBE mainCode CODE >384:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DC0 mainCode CODE >385:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DC2 mainCode CODE >386:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DC6 mainCode CODE >387:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DC8 mainCode CODE >388:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DCA mainCode CODE >389:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DCE mainCode CODE >390:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DD0 mainCode CODE >391:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DD2 mainCode CODE >392:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DD4 mainCode CODE >393:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DD6 mainCode CODE >396:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DDA mainCode CODE >397:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DDC mainCode CODE >398:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DE0 mainCode CODE >399:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DE2 mainCode CODE >400:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DE6 mainCode CODE >401:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DE8 mainCode CODE >402:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DEA mainCode CODE >403:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DEC mainCode CODE >404:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DEE mainCode CODE >405:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DF0 mainCode CODE >406:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DF2 mainCode CODE >407:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DF4 mainCode CODE >408:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DF6 mainCode CODE >409:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DFA mainCode CODE >410:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DFC mainCode CODE >414:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7DFE mainCode CODE >415:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E00 mainCode CODE >416:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E04 mainCode CODE >417:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E06 mainCode CODE >418:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E08 mainCode CODE >419:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E0A mainCode CODE >422:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E0C mainCode CODE >424:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E0E mainCode CODE >425:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E12 mainCode CODE >426:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E16 mainCode CODE >427:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E18 mainCode CODE >428:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E1A mainCode CODE >430:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E1C mainCode CODE >431:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E20 mainCode CODE >432:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E22 mainCode CODE >433:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E24 mainCode CODE >434:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E28 mainCode CODE >435:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E2A mainCode CODE >436:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E2C mainCode CODE >437:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E2E mainCode CODE >438:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E30 mainCode CODE >439:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E32 mainCode CODE >445:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E34 mainCode CODE >446:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E36 mainCode CODE >447:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E38 mainCode CODE >448:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E3C mainCode CODE >449:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E40 mainCode CODE >450:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E42 mainCode CODE >451:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E44 mainCode CODE >452:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E46 mainCode CODE >453:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E48 mainCode CODE >454:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E4A mainCode CODE >455:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E4C mainCode CODE >456:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E4E mainCode CODE >457:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E50 mainCode CODE >458:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E54 mainCode CODE >459:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E56 mainCode CODE >463:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E58 mainCode CODE >464:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E5A mainCode CODE >465:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E5C mainCode CODE >466:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E5E mainCode CODE >467:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E60 mainCode CODE >468:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E62 mainCode CODE >470:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E64 mainCode CODE >471:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E66 mainCode CODE >472:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E68 mainCode CODE >474:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E6A mainCode CODE >475:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E6C mainCode CODE >477:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E6E mainCode CODE >478:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E70 mainCode CODE >480:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E72 mainCode CODE >481:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E74 mainCode CODE >483:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E76 mainCode CODE >485:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E78 mainCode CODE >486:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E7C mainCode CODE >489:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E7E mainCode CODE >490:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E80 mainCode CODE >491:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E82 mainCode CODE >492:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E86 mainCode CODE >493:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E8A mainCode CODE >494:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E8C mainCode CODE >495:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E8E mainCode CODE >496:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E90 mainCode CODE >497:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E92 mainCode CODE >498:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E96 mainCode CODE >499:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E9A mainCode CODE >500:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E9C mainCode CODE >501:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7E9E mainCode CODE >502:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EA0 mainCode CODE >503:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EA2 mainCode CODE >504:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EA6 mainCode CODE >505:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EA8 mainCode CODE >508:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EAA mainCode CODE >509:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EAC mainCode CODE >510:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EAE mainCode CODE >511:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EB0 mainCode CODE >512:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EB2 mainCode CODE >513:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EB4 mainCode CODE >514:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EB6 mainCode CODE >515:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EB8 mainCode CODE >516:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EBA mainCode CODE >517:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EBC mainCode CODE >518:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EBE mainCode CODE >519:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EC0 mainCode CODE >520:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EC2 mainCode CODE >521:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EC4 mainCode CODE >522:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EC8 mainCode CODE >523:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7ECC mainCode CODE >524:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7ECE mainCode CODE >525:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7ED0 mainCode CODE >526:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7ED4 mainCode CODE >527:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7ED8 mainCode CODE >528:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EDA mainCode CODE >529:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EDE mainCode CODE >530:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EE2 mainCode CODE >531:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EE4 mainCode CODE >532:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EE6 mainCode CODE >533:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EEA mainCode CODE >534:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EEC mainCode CODE >537:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EEE mainCode CODE >538:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EF0 mainCode CODE >539:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EF4 mainCode CODE >540:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EF8 mainCode CODE >542:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EFA mainCode CODE >543:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EFC mainCode CODE >544:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7EFE mainCode CODE >545:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F00 mainCode CODE >546:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F02 mainCode CODE >547:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F04 mainCode CODE >548:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F06 mainCode CODE >549:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F08 mainCode CODE >550:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F0A mainCode CODE >551:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F0C mainCode CODE >552:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F0E mainCode CODE >553:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F10 mainCode CODE >554:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F14 mainCode CODE >556:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F16 mainCode CODE >557:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F18 mainCode CODE >559:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F1A mainCode CODE >560:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F1E mainCode CODE >561:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F20 mainCode CODE >562:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F22 mainCode CODE >564:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F24 mainCode CODE >566:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F26 mainCode CODE >567:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F28 mainCode CODE >568:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F2A mainCode CODE >569:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F2C mainCode CODE >570:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F2E mainCode CODE >571:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F30 mainCode CODE >572:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F32 mainCode CODE >574:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F34 mainCode CODE >575:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F36 mainCode CODE >577:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F38 mainCode CODE >578:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F3C mainCode CODE >579:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F3E mainCode CODE >580:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F40 mainCode CODE >581:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F42 mainCode CODE >582:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F46 mainCode CODE >583:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F48 mainCode CODE >584:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F4A mainCode CODE >585:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F4C mainCode CODE >586:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F4E mainCode CODE >587:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F50 mainCode CODE >594:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F58 mainCode CODE >595:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F60 mainCode CODE >596:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F68 mainCode CODE >597:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F6A mainCode CODE >601:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F70 mainCode CODE >602:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F76 mainCode CODE >603:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F7C mainCode CODE >604:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F82 mainCode CODE >605:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F88 mainCode CODE >609:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F90 mainCode CODE >610:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7F98 mainCode CODE >611:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7FA0 mainCode CODE >616:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7FA8 mainCode CODE >617:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7FB0 mainCode CODE >618:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7FB8 mainCode CODE >619:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7FC0 mainCode CODE >621:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7FC8 mainCode CODE >622:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7FD0 mainCode CODE >623:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7FD8 mainCode CODE >624:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7FE0 mainCode CODE >626:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7FE8 mainCode CODE >627:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7FF0 mainCode CODE >628:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7FF8 mainCode CODE >629:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+7BC8 resetVec CODE >80:C:\Users\shans\Desktop\Compiladores\Proyecto_Tulio.X\Tulio.asm
+# %SYMTAB Section
+# An enumeration of all symbols in the program.
+# The beginning of the section is indicated by %SYMTAB.
+# Each line describes a single symbol as follows:
+#    <label> <value> [-]<load-adj> <class> <space> <psect> <file-name>
+# The value and load-adj are both in unqualified hexadecimal.
+# All other numeric values are in decimal.  The load-adj is the
+# quantity one needs to add to the symbol value in order to obtain the load
+# address of the symbol.  This value may be signed. If the symbol
+# was defined in a psect then <psect> will be "-". File-name
+# is the name of the object file in which the symbol was defined.
+%SYMTAB
+__Hspace_0 8000 0 ABS 0 - -
+__Hspace_1 1A 0 ABS 0 - -
+__Hspace_3 0 0 ABS 0 - -
+__Hspace_4 60000E 0 ABS 0 - -
+__Hudata_bank0 0 0 ABS 0 udata_bank0 -
+__Hudata_bank1 0 0 ABS 0 udata_bank1 -
+__Hudata_bank2 0 0 ABS 0 udata_bank2 -
+__Hudata_bank3 0 0 ABS 0 udata_bank3 -
+__Hudata_bank4 0 0 ABS 0 udata_bank4 -
+__Hudata_bank5 0 0 ABS 0 udata_bank5 -
+__Hudata_bank6 0 0 ABS 0 udata_bank6 -
+__Hudata_bank7 0 0 ABS 0 udata_bank7 -
+__L__absolute__ 0 0 ABS 0 __absolute__ -
+__LresetVec 0 0 ABS 0 resetVec -
+__LmainCode 0 0 ABS 0 mainCode -
+__HresetVec 0 0 ABS 0 resetVec -
+isa$xinst 0 0 ABS 0 - build/default/debug/Tulio.o
+__Hedata 0 0 ABS 0 edata -
+__Hudata 0 0 ABS 0 udata -
+__HmainCode 0 0 ABS 0 mainCode -
+__Hconfig 30000E 0 CONFIG 4 config -
+__Ledata 0 0 ABS 0 edata -
+__Ludata 0 0 ABS 0 udata -
+__Hcode 0 0 ABS 0 code -
+__Hdata 0 0 ABS 0 data -
+__Lcode 0 0 ABS 0 code -
+__Ldata 0 0 ABS 0 data -
+__S0 8000 0 ABS 0 - -
+__S1 1A 0 ABS 0 - -
+__S3 0 0 ABS 0 - -
+__Lconfig 0 0 CONFIG 4 config -
+isa$std 1 0 ABS 0 - build/default/debug/Tulio.o
+__Lspace_0 0 0 ABS 0 - -
+__Lspace_1 0 0 ABS 0 - -
+__Lspace_3 0 0 ABS 0 - -
+__Lspace_4 0 0 ABS 0 - -
+__Ludata_bank0 0 0 ABS 0 udata_bank0 -
+__Ludata_bank1 0 0 ABS 0 udata_bank1 -
+__Ludata_bank2 0 0 ABS 0 udata_bank2 -
+__Ludata_bank3 0 0 ABS 0 udata_bank3 -
+__Ludata_bank4 0 0 ABS 0 udata_bank4 -
+__Ludata_bank5 0 0 ABS 0 udata_bank5 -
+__Ludata_bank6 0 0 ABS 0 udata_bank6 -
+__Ludata_bank7 0 0 ABS 0 udata_bank7 -
+__H__absolute__ 0 0 ABS 0 __absolute__ -
+__Hudata_acs 0 0 ABS 0 udata_acs -
+__Ludata_acs 0 0 ABS 0 udata_acs -
+# %SPLITSTAB Section
+# This section enumerates all the psect splits performed by the assembler.
+# The beginning of the section is indicated by %SPLITSTAB.
+# Each line is a record a particular split, where the parent psect is on
+# the left and the child on the right.  Note that a child psect is always
+# split form the top of the parent psect. All splits from a given parent
+# are listed in the order in which they occurred.
+%SPLITSTAB
+# %DABS Section
+# This section contains a table of all usuage of the assember
+# directive DABS in the program. Each line has the following format:
+#   <name> <space> <address> <size>
+# If the DABS was originally labelled then that shall be <name>,
+# otherwise name will be "-".  The <space> number is in decimal.
+# <address> and <size> are in byte units as unqaulified hexadecimal
+%DABS
+# %SEGMENTS Section
+# This sections enumerates the segments of the program.  Each segment
+# is described on a single line as follows:
+#    <name> <space> <link address> <file address> <size> <delta>
+# Addresses and size are in unqualified hexadecimal.  The link address
+# and size are in units of delta. The file address is in units of bytes.
+# All other numeric quantities are in decimal.
+%SEGMENTS
+resetVec 0 7BC8 7BC8 4 1
+mainCode 0 7BCC 7BCC 434 1
+udata_acs 1 0 0 1A 1
+# %NOTES Section
+# This section contains data of all the note-psects.  The beginning of the section
+# is indicated by %NOTES. The first line indicates the name and decimal
+# byte-length of the first note-psect, e.g.
+#   $codecov_info_hdr 16
+# Each line that follows contains the byte-data of the psect in hexadecimal as a
+# space-separated list. These lines are limited to 16 bytes of data.
+%NOTES
