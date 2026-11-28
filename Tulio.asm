@@ -1,5 +1,5 @@
 ;==============================================================================
-;  TULIO - Mascota virtual tipo Tamagochi            (version para PIC-AS / XC8)
+;  TULIO - Mascota virtual tipo Tamagochi          
 ;  MCU    : PIC18F4550  (oscilador interno 8 MHz -> Fcy = 2 MHz)
 ;  Display: OLED SSD1306 128x64 por I2C (direccion 0x78 = 0x3C << 1)
 ;
